@@ -1,6 +1,5 @@
 Welcome to the 2024_Group5 wiki!
 
-Test link: [hi](https://docs.github.com/en/communities/documenting-your-project-with-wikis/changing-access-permissions-for-wikis)
 
 [Methods](https://docs.google.com/document/d/1ZKNE2jh6PV2XWHVeCrjUZ8imBOnMrhnNcwqRXc-X0iU/edit)
 
